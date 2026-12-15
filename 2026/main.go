@@ -17,4 +17,9 @@ func main() {
 	fmt.Println("--- Day 3 ---")
 	day3_1()
 	day3_2()
+
+	// Day 4
+	fmt.Println("--- Day 4 ---")
+	day4_1()
+	day4_2()
 }
